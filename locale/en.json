@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Security audit",
+    "description": "Read-only security-audit agent preset plus the host-level `subagent_security` tool that always spawns it. The preset reads and searches files and adds the audit skill; it cannot write, edit or apply a patch, and its composition adds no shell or network tool. It ships its audit skill and an OWASP-derived reference library inside the package. Host-level tools (browser, MCP servers, team tools, terminals) are forbidden by the preset's instructions rather than removed."
+  }
+}

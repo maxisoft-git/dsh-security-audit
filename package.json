@@ -1,0 +1,63 @@
+{
+  "name": "dsh-security-audit",
+  "version": "1.0.0",
+  "description": "Read-only security-audit agent preset for DeepSeek Harness plus the subagent_security delegation tool that spawns it.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "maxisoft-git",
+    "url": "https://github.com/maxisoft-git"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maxisoft-git/dsh-security-audit.git"
+  },
+  "homepage": "https://github.com/maxisoft-git/dsh-security-audit#readme",
+  "bugs": {
+    "url": "https://github.com/maxisoft-git/dsh-security-audit/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "cordis",
+    "security",
+    "audit",
+    "agent",
+    "preset",
+    "subagent"
+  ],
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "skills",
+    "icon.svg",
+    "assets",
+    "README*.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "SECURITY-AUDIT.md",
+    "locale"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "verify": "node scripts/verify-bundle.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "icon": "icon.svg",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  }
+}
